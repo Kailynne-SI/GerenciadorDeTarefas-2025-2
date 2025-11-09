@@ -1,0 +1,27 @@
+# Ignorar dependências do Node
+node_modules/
+
+# Ignorar logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignorar arquivos do Vite/React build
+dist/
+build/
+
+# Ambiente (chaves, configs secretas)
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+.vite/
+.next/
+.temp/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

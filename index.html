@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gerenciador de Tarefas e Documentos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Gerenciador de Tarefas & Documentos</h1>
+    <section class="panel">
+      <h2>Tarefas</h2>
+      <form id="taskForm">
+        <input id="taskInput" placeholder="Nova tarefa..." required />
+        <button type="submit">Adicionar</button>
+      </form>
+      <ul id="tasksList"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>Documentos</h2>
+      <form id="docForm">
+        <input id="docTitle" placeholder="Título do documento..." required />
+        <textarea id="docContent" placeholder="Conteúdo..."></textarea>
+        <button type="submit">Criar Documento</button>
+      </form>
+      <ul id="docsList"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
